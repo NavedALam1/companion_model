@@ -1,0 +1,194 @@
+{
+  "api_info": {
+    "base_url": "http://localhost:8001",
+    "api_key": "Token naijbcwhcw90ok2498yjkenf298hqwkjv",
+    "headers": {
+      "Authorization": "Token naijbcwhcw90ok2498yjkenf298hqwkjv",
+      "Content-Type": "application/json"
+    }
+  },
+  "curl_commands": {
+    "chat_endpoints": [
+      {
+        "name": "Basic Chat with Kety",
+        "description": "Simple conversation with Kety",
+        "curl": "curl -X POST \"http://localhost:8001/api/v1/chat\" -H \"Authorization: Token naijbcwhcw90ok2498yjkenf298hqwkjv\" -H \"Content-Type: application/json\" -d '{\"user_id\": \"user_123\", \"message\": \"Hey! Kaise ho?\", \"session_id\": \"session_456\"}'"
+      },
+      {
+        "name": "Tell Kety Your Name",
+        "description": "Tell Kety your name for memory test",
+        "curl": "curl -X POST \"http://localhost:8001/api/v1/chat\" -H \"Authorization: Token naijbcwhcw90ok2498yjkenf298hqwkjv\" -H \"Content-Type: application/json\" -d '{\"user_id\": \"user_123\", \"message\": \"Mera naam Naved hai\", \"session_id\": \"session_456\"}'"
+      },
+      {
+        "name": "Ask Kety Your Name",
+        "description": "Ask Kety to remember your name",
+        "curl": "curl -X POST \"http://localhost:8001/api/v1/chat\" -H \"Authorization: Token naijbcwhcw90ok2498yjkenf298hqwkjv\" -H \"Content-Type: application/json\" -d '{\"user_id\": \"user_123\", \"message\": \"Mera naam kya hai?\", \"session_id\": \"session_456\"}'"
+      },
+      {
+        "name": "Tell Kety About Your Job",
+        "description": "Tell Kety about your job",
+        "curl": "curl -X POST \"http://localhost:8001/api/v1/chat\" -H \"Authorization: Token naijbcwhcw90ok2498yjkenf298hqwkjv\" -H \"Content-Type: application/json\" -d '{\"user_id\": \"user_123\", \"message\": \"Main software engineer hun\", \"session_id\": \"session_456\"}'"
+      },
+      {
+        "name": "Ask Kety About Your Job",
+        "description": "Ask Kety about your job",
+        "curl": "curl -X POST \"http://localhost:8001/api/v1/chat\" -H \"Authorization: Token naijbcwhcw90ok2498yjkenf298hqwkjv\" -H \"Content-Type: application/json\" -d '{\"user_id\": \"user_123\", \"message\": \"Main kya kaam karta hun?\", \"session_id\": \"session_456\"}'"
+      },
+      {
+        "name": "Test Happy Mood Detection",
+        "description": "Test happy mood detection",
+        "curl": "curl -X POST \"http://localhost:8001/api/v1/chat\" -H \"Authorization: Token naijbcwhcw90ok2498yjkenf298hqwkjv\" -H \"Content-Type: application/json\" -d '{\"user_id\": \"user_123\", \"message\": \"Mast hai! Kya scene hai?\", \"session_id\": \"session_456\"}'"
+      },
+      {
+        "name": "Test Sad Mood Detection",
+        "description": "Test sad mood detection",
+        "curl": "curl -X POST \"http://localhost:8001/api/v1/chat\" -H \"Authorization: Token naijbcwhcw90ok2498yjkenf298hqwkjv\" -H \"Content-Type: application/json\" -d '{\"user_id\": \"user_123\", \"message\": \"Bahut udaas hun aaj\", \"session_id\": \"session_456\"}'"
+      },
+      {
+        "name": "Test Anxious Mood Detection",
+        "description": "Test anxious mood detection",
+        "curl": "curl -X POST \"http://localhost:8001/api/v1/chat\" -H \"Authorization: Token naijbcwhcw90ok2498yjkenf298hqwkjv\" -H \"Content-Type: application/json\" -d '{\"user_id\": \"user_123\", \"message\": \"Thoda tension hai yaar\", \"session_id\": \"session_456\"}'"
+      },
+      {
+        "name": "Test Memory Question",
+        "description": "Test memory-related questions",
+        "curl": "curl -X POST \"http://localhost:8001/api/v1/chat\" -H \"Authorization: Token naijbcwhcw90ok2498yjkenf298hqwkjv\" -H \"Content-Type: application/json\" -d '{\"user_id\": \"user_123\", \"message\": \"Kya yaad hai humne pehle baat ki thi?\", \"session_id\": \"session_456\"}'"
+      },
+      {
+        "name": "Test Office Context",
+        "description": "Tell Kety you came from office",
+        "curl": "curl -X POST \"http://localhost:8001/api/v1/chat\" -H \"Authorization: Token naijbcwhcw90ok2498yjkenf298hqwkjv\" -H \"Content-Type: application/json\" -d '{\"user_id\": \"user_123\", \"message\": \"Main office se aa raha hun\", \"session_id\": \"session_456\"}'"
+      },
+      {
+        "name": "Ask About Office",
+        "description": "Ask Kety about office context",
+        "curl": "curl -X POST \"http://localhost:8001/api/v1/chat\" -H \"Authorization: Token naijbcwhcw90ok2498yjkenf298hqwkjv\" -H \"Content-Type: application/json\" -d '{\"user_id\": \"user_123\", \"message\": \"Main kahan se aa raha hun?\", \"session_id\": \"session_456\"}'"
+      }
+    ],
+    "mood_tracking_endpoints": [
+      {
+        "name": "Track Happy Mood",
+        "description": "Track a happy mood",
+        "curl": "curl -X POST \"http://localhost:8001/api/v1/mood/track\" -H \"Authorization: Token naijbcwhcw90ok2498yjkenf298hqwkjv\" -H \"Content-Type: application/json\" -d '{\"user_id\": \"user_123\", \"mood_level\": \"happy\", \"notes\": \"Feeling good today\", \"activities\": [\"work\", \"exercise\"]}'"
+      },
+      {
+        "name": "Track Sad Mood",
+        "description": "Track a sad mood",
+        "curl": "curl -X POST \"http://localhost:8001/api/v1/mood/track\" -H \"Authorization: Token naijbcwhcw90ok2498yjkenf298hqwkjv\" -H \"Content-Type: application/json\" -d '{\"user_id\": \"user_123\", \"mood_level\": \"sad\", \"notes\": \"Feeling down today\", \"activities\": [\"work\"]}'"
+      },
+      {
+        "name": "Track Anxious Mood",
+        "description": "Track an anxious mood",
+        "curl": "curl -X POST \"http://localhost:8001/api/v1/mood/track\" -H \"Authorization: Token naijbcwhcw90ok2498yjkenf298hqwkjv\" -H \"Content-Type: application/json\" -d '{\"user_id\": \"user_123\", \"mood_level\": \"anxious\", \"notes\": \"Feeling worried\", \"activities\": [\"work\"]}'"
+      }
+    ],
+    "crisis_detection_endpoints": [
+      {
+        "name": "Crisis Detection - Low Level",
+        "description": "Test crisis detection with low-level indicators",
+        "curl": "curl -X POST \"http://localhost:8001/api/v1/crisis/detect\" -H \"Authorization: Token naijbcwhcw90ok2498yjkenf298hqwkjv\" -H \"Content-Type: application/json\" -d '{\"user_id\": \"user_123\", \"message\": \"I am feeling really down today\", \"context\": {}}'"
+      },
+      {
+        "name": "Crisis Detection - High Level",
+        "description": "Test crisis detection with high-level indicators",
+        "curl": "curl -X POST \"http://localhost:8001/api/v1/crisis/detect\" -H \"Authorization: Token naijbcwhcw90ok2498yjkenf298hqwkjv\" -H \"Content-Type: application/json\" -d '{\"user_id\": \"user_123\", \"message\": \"I don't know if I can go on anymore\", \"context\": {}}'"
+      }
+    ],
+    "user_endpoints": [
+      {
+        "name": "Get User Profile",
+        "description": "Retrieve user profile",
+        "curl": "curl -X GET \"http://localhost:8001/api/v1/user/user_123/profile\" -H \"Authorization: Token naijbcwhcw90ok2498yjkenf298hqwkjv\""
+      },
+      {
+        "name": "Get Mood History",
+        "description": "Retrieve user's mood history",
+        "curl": "curl -X GET \"http://localhost:8001/api/v1/user/user_123/mood/history?limit=10\" -H \"Authorization: Token naijbcwhcw90ok2498yjkenf298hqwkjv\""
+      }
+    ],
+    "resources_endpoints": [
+      {
+        "name": "Get Crisis Resources",
+        "description": "Retrieve crisis resources",
+        "curl": "curl -X GET \"http://localhost:8001/api/v1/resources/crisis\" -H \"Authorization: Token naijbcwhcw90ok2498yjkenf298hqwkjv\""
+      }
+    ],
+    "health_monitoring_endpoints": [
+      {
+        "name": "Get Health Status",
+        "description": "Get current health status of Azure OpenAI deployments",
+        "curl": "curl -X GET \"http://localhost:8001/api/v1/health/status\" -H \"Authorization: Token naijbcwhcw90ok2498yjkenf298hqwkjv\""
+      },
+      {
+        "name": "Update Health Status",
+        "description": "Manually trigger health status update",
+        "curl": "curl -X POST \"http://localhost:8001/api/v1/health/update\" -H \"Authorization: Token naijbcwhcw90ok2498yjkenf298hqwkjv\""
+      }
+    ]
+  },
+  "test_scenarios": {
+    "memory_test": [
+      {
+        "step": 1,
+        "action": "Tell Kety your name",
+        "curl": "curl -X POST \"http://localhost:8001/api/v1/chat\" -H \"Authorization: Token naijbcwhcw90ok2498yjkenf298hqwkjv\" -H \"Content-Type: application/json\" -d '{\"user_id\": \"test_user_1\", \"message\": \"Mera naam Naved hai\", \"session_id\": \"session_1\"}'"
+      },
+      {
+        "step": 2,
+        "action": "Tell Kety about your job",
+        "curl": "curl -X POST \"http://localhost:8001/api/v1/chat\" -H \"Authorization: Token naijbcwhcw90ok2498yjkenf298hqwkjv\" -H \"Content-Type: application/json\" -d '{\"user_id\": \"test_user_1\", \"message\": \"Main software engineer hun\", \"session_id\": \"session_1\"}'"
+      },
+      {
+        "step": 3,
+        "action": "Ask Kety about your name",
+        "curl": "curl -X POST \"http://localhost:8001/api/v1/chat\" -H \"Authorization: Token naijbcwhcw90ok2498yjkenf298hqwkjv\" -H \"Content-Type: application/json\" -d '{\"user_id\": \"test_user_1\", \"message\": \"Mera naam kya hai?\", \"session_id\": \"session_1\"}'"
+      },
+      {
+        "step": 4,
+        "action": "Ask Kety about your job",
+        "curl": "curl -X POST \"http://localhost:8001/api/v1/chat\" -H \"Authorization: Token naijbcwhcw90ok2498yjkenf298hqwkjv\" -H \"Content-Type: application/json\" -d '{\"user_id\": \"test_user_1\", \"message\": \"Main kya kaam karta hun?\", \"session_id\": \"session_1\"}'"
+      }
+    ],
+    "mood_detection_test": [
+      {
+        "step": 1,
+        "action": "Test happy mood",
+        "curl": "curl -X POST \"http://localhost:8001/api/v1/chat\" -H \"Authorization: Token naijbcwhcw90ok2498yjkenf298hqwkjv\" -H \"Content-Type: application/json\" -d '{\"user_id\": \"test_user_2\", \"message\": \"Mast hai! Kya scene hai?\", \"session_id\": \"session_2\"}'"
+      },
+      {
+        "step": 2,
+        "action": "Test sad mood",
+        "curl": "curl -X POST \"http://localhost:8001/api/v1/chat\" -H \"Authorization: Token naijbcwhcw90ok2498yjkenf298hqwkjv\" -H \"Content-Type: application/json\" -d '{\"user_id\": \"test_user_2\", \"message\": \"Bahut udaas hun aaj\", \"session_id\": \"session_2\"}'"
+      },
+      {
+        "step": 3,
+        "action": "Test anxious mood",
+        "curl": "curl -X POST \"http://localhost:8001/api/v1/chat\" -H \"Authorization: Token naijbcwhcw90ok2498yjkenf298hqwkjv\" -H \"Content-Type: application/json\" -d '{\"user_id\": \"test_user_2\", \"message\": \"Thoda tension hai yaar\", \"session_id\": \"session_2\"}'"
+      }
+    ],
+    "health_monitoring_test": [
+      {
+        "step": 1,
+        "action": "Check current health status",
+        "curl": "curl -X GET \"http://localhost:8001/api/v1/health/status\" -H \"Authorization: Token naijbcwhcw90ok2498yjkenf298hqwkjv\""
+      },
+      {
+        "step": 2,
+        "action": "Update health status",
+        "curl": "curl -X POST \"http://localhost:8001/api/v1/health/update\" -H \"Authorization: Token naijbcwhcw90ok2498yjkenf298hqwkjv\""
+      },
+      {
+        "step": 3,
+        "action": "Check updated health status",
+        "curl": "curl -X GET \"http://localhost:8001/api/v1/health/status\" -H \"Authorization: Token naijbcwhcw90ok2498yjkenf298hqwkjv\""
+      }
+    ]
+  },
+  "setup_instructions": {
+    "start_server": "cd Companion && python start_frontend.py",
+    "test_redis": "redis-cli ping",
+    "api_docs": "http://localhost:8001/docs",
+    "health_monitoring": "python health_monitor.py",
+    "cron_setup": "*/5 * * * * cd /path/to/Companion && python health_monitor.py"
+  }
+} 
